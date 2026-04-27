@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+
+        <PackageId>X-P.AhaTeam-CL.SpringCore</PackageId> <!-- 唯一的包ID -->
+        <Version>1.0.0</Version> <!-- 遵循语义化版本 -->
+        <Authors>X-P</Authors>
+        <Description>这是一个现代化、模块化高性能的我的世界启动器开发框架。</Description>
+
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild> <!-- 每次生成都打包 -->
+        <GenerateDocumentationFile>true</GenerateDocumentationFile> <!-- 生成XML文档，提供智能提示 -->
+
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="SpringCoreWeb\" />
+    </ItemGroup>
+
+</Project>
