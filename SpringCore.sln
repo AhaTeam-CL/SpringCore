@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpringCore", "SpringCore\SpringCore.csproj", "{71C415A8-798D-48F3-9D19-0247770895BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "Test\Test.csproj", "{FDD31646-A0B1-4E56-8A9B-72C57660B4F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpringLauncher", "SpringLauncher\SpringLauncher.csproj", "{E5338F95-3C74-4CBC-B2E0-9B054913FB04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71C415A8-798D-48F3-9D19-0247770895BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71C415A8-798D-48F3-9D19-0247770895BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71C415A8-798D-48F3-9D19-0247770895BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71C415A8-798D-48F3-9D19-0247770895BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDD31646-A0B1-4E56-8A9B-72C57660B4F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDD31646-A0B1-4E56-8A9B-72C57660B4F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDD31646-A0B1-4E56-8A9B-72C57660B4F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDD31646-A0B1-4E56-8A9B-72C57660B4F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5338F95-3C74-4CBC-B2E0-9B054913FB04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5338F95-3C74-4CBC-B2E0-9B054913FB04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5338F95-3C74-4CBC-B2E0-9B054913FB04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5338F95-3C74-4CBC-B2E0-9B054913FB04}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
